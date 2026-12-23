@@ -3,12 +3,13 @@
 ## Recent activity
 
 <!--readme-actions:activity_feed:start-->
+- 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(4h)_
 - 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(6d)_
 - 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(6d)_
 - 📤 Opened PR #7324 in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(6d)_
 - 💬 Commented on PR [#79006 Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006#issuecomment-7718851383) in [`apache/airflow`](https://github.com/apache/airflow) _(8d)_
-- 📤 Opened PR #18082 in [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) _(8d)_
-- 📤 Opened PR #79006 in [`apache/airflow`](https://github.com/apache/airflow) _(8d)_
+- 📤 Opened PR #18082 in [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) _(9d)_
+- 📤 Opened PR #79006 in [`apache/airflow`](https://github.com/apache/airflow) _(9d)_
 - 💬 Commented on issue [#2325 Inference cold start: measured breakdown and proposed optimizations](https://github.com/kaito-project/kaito/issues/2325#issuecomment-7268150254) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(3w)_
 - 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7268140317) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(3w)_
 <!--readme-actions:activity_feed:end-->
@@ -19,8 +20,7 @@
 | PR | Ref | Last reply | Age |
 | --- | --- | --- | --- |
 | [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) | [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) | [@kaxil](https://github.com/kaxil) | 6d |
-| [docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324) | [`strands-agents/harness-sdk#7324`](https://github.com/strands-agents/harness-sdk/pull/7324) | [@kaxil](https://github.com/kaxil) | 6d |
-| [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) | [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) | [@macroscopeapp[bot]](https://github.com/macroscopeapp[bot]) | 8d |
+| [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) | [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) | [@macroscopeapp[bot]](https://github.com/macroscopeapp[bot]) | 9d |
 <!--readme-actions:response_inbox:end-->
 
 ## Open pull requests
@@ -29,8 +29,7 @@
 | PR | Ref | State | Comments | Updated |
 | --- | --- | --- | --- | --- |
 | [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) | [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) | 🟡 open | 5 | 6d |
-| [docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324) | [`strands-agents/harness-sdk#7324`](https://github.com/strands-agents/harness-sdk/pull/7324) | 🟡 open | 1 | 6d |
-| [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) | [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) | 🟡 open | 1 | 8d |
+| [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) | [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) | 🟡 open | 1 | 9d |
 | [feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572) | [`kaito-project/kaito#2572`](https://github.com/kaito-project/kaito/pull/2572) | 🟡 open | 4 | 3w |
 | [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 0 | 4w |
 | [[Feat][Helm] Add a router-level Grafana dashboard](https://github.com/vllm-project/production-stack/pull/1186) | [`vllm-project/production-stack#1186`](https://github.com/vllm-project/production-stack/pull/1186) | 🟡 open | 0 | 6w |
@@ -43,6 +42,7 @@
 <!--readme-actions:merged_prs:start-->
 | PR | Ref | Merged |
 | --- | --- | --- |
+| [docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324) | [`strands-agents/harness-sdk#7324`](https://github.com/strands-agents/harness-sdk/pull/7324) | 2026-12-23 |
 | [Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006) | [`apache/airflow#79006`](https://github.com/apache/airflow/pull/79006) | 2026-12-15 |
 | [ci: sign the SBOM files attached to releases](https://github.com/llm-d/llm-d-router/pull/3802) | [`llm-d/llm-d-router#3802`](https://github.com/llm-d/llm-d-router/pull/3802) | 2026-11-24 |
 | [esti: test lakectl fs upload of files over 5GiB](https://github.com/treeverse/lakeFS/pull/10478) | [`treeverse/lakeFS#10478`](https://github.com/treeverse/lakeFS/pull/10478) | 2026-11-07 |
