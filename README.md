@@ -3,7 +3,7 @@
 ## Recent activity
 
 <!--readme-actions:activity_feed:start-->
-- 📤 Opened PR #61885 in [`apache/spark`](https://github.com/apache/spark) _(2d)_
+- 📤 Opened PR #61885 in [`apache/spark`](https://github.com/apache/spark) _(3d)_
 - 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(5d)_
 - 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(5d)_
 - 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(5d)_
@@ -14,9 +14,7 @@
 - 💬 Commented on PR [#79006 Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006#issuecomment-7718851383) in [`apache/airflow`](https://github.com/apache/airflow) _(2w)_
 - 📤 Opened PR #18082 in [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) _(2w)_
 - 📤 Opened PR #79006 in [`apache/airflow`](https://github.com/apache/airflow) _(2w)_
-- 💬 Commented on issue [#2325 Inference cold start: measured breakdown and proposed optimizations](https://github.com/kaito-project/kaito/issues/2325#issuecomment-7268150254) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(4w)_
 - 🚫 Closed PR #2572 in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(4w)_
-- 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7268140317) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(4w)_
 <!--readme-actions:activity_feed:end-->
 
 ## Awaiting my reply
@@ -33,7 +31,7 @@
 <!--readme-actions:open_prs:start-->
 | PR | Ref | State | Comments | Updated |
 | --- | --- | --- | --- | --- |
-| [[SPARK-63318][PYTHON] Respect useLargeVarTypes in the Arrow C stream schema](https://github.com/apache/spark/pull/61885) | [`apache/spark#61885`](https://github.com/apache/spark/pull/61885) | 🟡 open | 0 | 2d |
+| [[SPARK-63318][PYTHON] Respect useLargeVarTypes in the Arrow C stream schema](https://github.com/apache/spark/pull/61885) | [`apache/spark#61885`](https://github.com/apache/spark/pull/61885) | 🟡 open | 0 | 3d |
 | [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 1 | 5d |
 | [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) | [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) | 🟡 open | 3 | 5d |
 | [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) | [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) | 🟡 open | 8 | 5d |
