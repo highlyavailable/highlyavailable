@@ -3,7 +3,7 @@
 ## Recent activity
 
 <!--readme-actions:activity_feed:start-->
-- 📤 Opened PR #61885 in [`apache/spark`](https://github.com/apache/spark) _(4d)_
+- 📤 Opened PR #61885 in [`apache/spark`](https://github.com/apache/spark) _(5d)_
 - 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(7d)_
 - 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(7d)_
 - 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(7d)_
@@ -31,7 +31,7 @@
 <!--readme-actions:open_prs:start-->
 | PR | Ref | State | Comments | Updated |
 | --- | --- | --- | --- | --- |
-| [[SPARK-63318][PYTHON] Respect useLargeVarTypes in the Arrow C stream schema](https://github.com/apache/spark/pull/61885) | [`apache/spark#61885`](https://github.com/apache/spark/pull/61885) | 🟡 open | 0 | 4d |
+| [[SPARK-63318][PYTHON] Respect useLargeVarTypes in the Arrow C stream schema](https://github.com/apache/spark/pull/61885) | [`apache/spark#61885`](https://github.com/apache/spark/pull/61885) | 🟡 open | 0 | 5d |
 | [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 1 | 7d |
 | [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) | [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) | 🟡 open | 3 | 7d |
 | [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) | [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) | 🟡 open | 8 | 7d |
